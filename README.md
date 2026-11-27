@@ -29,7 +29,7 @@ Baselines are the majority class (classification) or the target's standard devia
 - **OriginYear** is weak. A few ancient games dominate the squared error, and CV and holdout results differ widely.
 - **BestAgent** shows little gain over always predicting Alpha-Beta, and falls below that baseline on the holdout set.
 
-![Cross-validation versus holdout performance](figures/cv_vs_holdout.png)
+[Cross-validation versus holdout performance](figures/cv_vs_holdout.png)
 
 ## Approach
 
@@ -39,7 +39,7 @@ Baselines are the majority class (classification) or the target's standard devia
 4. **Leakage control:** imputation and scaling sit inside scikit-learn pipelines, refitted on each training fold.
 5. **Interpretation:** impurity-based Random Forest feature importance.
 
-![PCA and t-SNE projections](figures/dimension_reduction.png)
+[PCA and t-SNE projections](figures/dimension_reduction.png)
 
 ## Limitations and next steps
 
