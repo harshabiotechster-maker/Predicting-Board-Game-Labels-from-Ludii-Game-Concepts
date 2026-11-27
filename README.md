@@ -1,0 +1,2 @@
+# Predicting-Board-Game-Labels-from-Ludii-Game-Concepts
+Rules reveal what kind of game you're playing, but not much about where or when it came from. 🎲  I trained ML models on 463 Ludii game concepts from 398 board games: • Category: 96% holdout accuracy (baseline 33%) • Region: 40% (baseline 21%) • Origin year: weak and unstable  Code and report: [GitHub link]  #MachineLearning #DataScience #Python
